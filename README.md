@@ -1,5 +1,5 @@
 # 📚 Archscope
-A collection of articles offering a broad perspective on the rapidly evolving AX trends.
+Collection of Hands-on Labs across my customers. 
 
 # 🪪 License
 
