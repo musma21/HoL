@@ -1,4 +1,4 @@
-# 📚 Archscope
+# 📚 Hands-on Labs
 Collection of Hands-on Labs across my customers. 
 
 # 🪪 License
